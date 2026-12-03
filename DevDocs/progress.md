@@ -79,3 +79,12 @@ git diff --stat
 # Recent commits
 git log --oneline -5
 ```
+
+## Deploy Log
+
+### 2026-12-03 15:28 — chore/state-machines-docs-20261203 (validate)
+<!-- deploy:f9a74bd-1796279248-ToGdBt -->
+- Files: 1 changed (`DevDocs/ (1)`)
+  - `DevDocs/implicit-state-machines.md`
+- Commits ahead of origin/main (1):
+  - chore: document implicit state machines
